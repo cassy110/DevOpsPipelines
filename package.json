@@ -1,0 +1,21 @@
+{
+  "name": "devops101",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hello.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psychokeed/DevOps101.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/psychokeed/DevOps101/issues"
+  },
+  "homepage": "https://github.com/psychokeed/DevOps101#readme"
+}
